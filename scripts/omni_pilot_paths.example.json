@@ -1,0 +1,7 @@
+{
+  "OMNI_GT_JSON": "path/to/OmniDocBench.json",
+  "OMNI_UPSTAGE_PRED_MD": "path/to/upstage_markdown",
+  "OMNI_PADDLE16_PRED_MD": "path/to/paddleocr_vl_markdown_folder_1",
+  "OMNI_PADDLE_PRED_MD": "path/to/paddleocr_vl_markdown_folder_2",
+  "OMNI_MINERU_PRED_DIR": "path/to/mineru_output"
+}
